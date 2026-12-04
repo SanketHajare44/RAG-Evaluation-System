@@ -1,62 +1,20 @@
-# Environment & Secrets
-
-.env
-.env.*
-!.env.example
-
 # Python
-
 __pycache__/
 *.py[cod]
-*.pyo
-*.pyd
-*.so
-
-# Virtual Environments
-
-.venv/
-venv/
-env/
-
-# Package / Build
-
-build/
-dist/
 *.egg-info/
 
-# Jupyter Notebook
+# Virtual Environment
+.venv/
+venv/
 
-.ipynb_checkpoints/
+# Environment variables
+.env
+.env.*
 
-# Testing & Coverage
-
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logs
-
-*.log
-logs/
-
-# IDEs & Editors
-
+# IDE
 .vscode/
 .idea/
 
-# OS Files
-
-.DS_Store
-Thumbs.db
-
 # Cache
-
-.cache/
-tmp/
-temp/
-
-# Generated Evaluation Results
-
-results/
-evaluation_results/
-experiments/results/
+.pytest_cache/
+.ruff_cache/
