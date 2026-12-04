@@ -1,0 +1,27 @@
+[project]
+name = "rag-evaluation-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SanketHajare44", email = "sankethajare44@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain-google-genai>=4.5.4",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.1",
+]
+
+[project.scripts]
+rag-evaluation-system = "rag_evaluation_system:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
