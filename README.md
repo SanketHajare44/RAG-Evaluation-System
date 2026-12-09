@@ -67,27 +67,13 @@ The set is small by design, so every question can be inspected manually. The tra
 
 ## Pipeline and Architecture
 
-```mermaid
-flowchart TD
-    A["Research Paper PDF"] --> B["PDF Text Extraction (PyMuPDF)"]
-    B --> C["Chunking"]
-    C --> D["Embeddings"]
-    D --> E["InMemoryVectorStore"]
-
-    F["Question"] --> G["RAG Agent"]
-    E --> H["Top-k Retrieval"]
-    G --> H
-    H --> I["Retrieved Context"]
-    I --> J["Gemini"]
-    J --> K["Generated Answer"]
-
-    L["Eval Dataset"] --> M["Evaluation Runner"]
-    K --> M
-    I --> M
-    M --> O["DeepEval Metrics"]
-    O --> Q["Experiment Results"]
-    Q --> R["Experiment Comparison"]
-```
+<p align="center">
+  <img
+    src="screenshots/projectflow.png"
+    alt="RAG Evaluation System Architecture"
+    width="100%"
+  />
+</p>
 
 | Stage                 | Implementation                                                                                           |
 | --------------------- | -------------------------------------------------------------------------------------------------------- |
